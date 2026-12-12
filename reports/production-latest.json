@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-12T00:33:30.504548+00:00",
-  "commit": "2c0bee04518171a9e6c8b22949018468958a151b",
+  "checked_at_utc": "2026-12-12T23:09:11.073638+00:00",
+  "commit": "2c25fdc8391e460a8b11ca8768844a4afa65e54f",
   "commit_role": "workflow_trigger_commit_not_report_publication_commit",
-  "workflow_run_id": "48906326762",
+  "workflow_run_id": "49038177003",
   "checked_production_origin": "https://gold-v22-real-data-v1.vercel.app",
   "endpoints": {
     "tga-2026": {
@@ -21,7 +21,7 @@
       "last_date": null,
       "data": {
         "status": "v22_source_feasibility_audit",
-        "as_of": "2026-12-12T00:33:11.079Z",
+        "as_of": "2026-12-12T23:08:50.227Z",
         "fred": [
           {
             "series": "DFII10",
@@ -63,15 +63,15 @@
           {
             "symbol": "GC=F",
             "status": "available",
-            "bars": 13532,
-            "valid_ohlc_bars": 10706,
-            "invalid_or_missing_ohlc_bars": 2826,
+            "bars": 13538,
+            "valid_ohlc_bars": 10705,
+            "invalid_or_missing_ohlc_bars": 2833,
             "first_date": "2025-02-02T23:00:00.000Z",
-            "last_date": "2026-12-11T21:59:55.000Z",
+            "last_date": "2026-12-11T21:00:00.000Z",
             "hourly_per_year": {
               "2024": 0,
               "2025": 5281,
-              "2026": 5425
+              "2026": 5424
             },
             "complete_utc_four_hour_buckets": 2320,
             "complete_utc_four_hour_per_year": {
@@ -518,7 +518,7 @@
           },
           {
             "date": "2026-12-11",
-            "close": 105.49299621582031
+            "close": 105.51000213623047
           }
         ],
         "usable_for_full_v22_point_in_time": false,
@@ -2776,16 +2776,16 @@
       "last_date": null,
       "data": {
         "status": "research_cme_session_hour_integrity_audited",
-        "as_of": "2026-12-12T00:32:59.000Z",
+        "as_of": "2026-12-12T23:08:51.000Z",
         "source": "Yahoo GC=F 1h proxy",
         "new_york_session_anchor": "18:00 America/New_York (17:00 CT) daily CME Globex re-open, DST aware",
         "four_hour_slots": "18-22,22-02,02-06,06-10,10-14 New York local; 14-18 session-break overlap explicitly excluded",
         "counts": {
-          "raw_hours": 13532,
-          "distinct_raw_timestamps": 13532,
+          "raw_hours": 13538,
+          "distinct_raw_timestamps": 13538,
           "valid_ohlc_on_hour_nonduplicated": 10689,
-          "missing_or_invalid_ohlc": 2826,
-          "not_exact_utc_hour": 17,
+          "missing_or_invalid_ohlc": 2833,
+          "not_exact_utc_hour": 16,
           "unclosed_current_hour": 0,
           "duplicate_hour": 0,
           "duplicate_timestamp": 0,
@@ -2967,7 +2967,7 @@
       "last_date": null,
       "data": {
         "status": "v22_lagged_feature_join_incomplete",
-        "as_of": "2026-12-12T00:33:27.294Z",
+        "as_of": "2026-12-12T23:09:07.223Z",
         "gold_proxy": "Yahoo GC=F hourly to New-York-session 4h, validated closed candles",
         "asof_policy": "Conservative calendar-day delays only. Not a verified source release calendar or historical vintage archive.",
         "assumed_not_before_lags_calendar_days": {
@@ -3092,9 +3092,9 @@
           }
         },
         "ohlc_quality": {
-          "raw": 14150,
-          "missing_ohlc": 2967,
-          "off_hour": 17,
+          "raw": 14156,
+          "missing_ohlc": 2974,
+          "off_hour": 16,
           "unclosed": 0,
           "duplicate_hours": 0,
           "nonconsecutive_groups": 0,
@@ -3674,14 +3674,21 @@
           "v22-ohlc-integrity"
         ],
         "checks": {
-          "forecast": {
+          "treasury": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
             "source_as_of": "2026-12-10",
             "error": null
           },
-          "treasury": {
+          "v22-dxy-audit": {
+            "http_status": 200,
+            "valid": true,
+            "failure_type": null,
+            "source_as_of": null,
+            "error": null
+          },
+          "forecast": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
@@ -3692,21 +3699,7 @@
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-12T00:32:59.000Z",
-            "error": null
-          },
-          "v22-dxy-audit": {
-            "http_status": 200,
-            "valid": true,
-            "failure_type": null,
-            "source_as_of": null,
-            "error": null
-          },
-          "v22-cot-audit": {
-            "http_status": 200,
-            "valid": true,
-            "failure_type": null,
-            "source_as_of": null,
+            "source_as_of": "2026-12-12T23:08:27.000Z",
             "error": null
           },
           "tga-identity": {
@@ -3714,6 +3707,13 @@
             "valid": true,
             "failure_type": null,
             "source_as_of": "2026-12-10",
+            "error": null
+          },
+          "v22-cot-audit": {
+            "http_status": 200,
+            "valid": true,
+            "failure_type": null,
+            "source_as_of": null,
             "error": null
           },
           "robustness-backtest": {
@@ -3734,7 +3734,7 @@
             "http_status": 200,
             "valid": false,
             "failure_type": "source_validation_failed",
-            "source_as_of": "2026-12-12T00:33:11.079Z",
+            "source_as_of": "2026-12-12T23:08:38.485Z",
             "error": "v22_source_feasibility_audit"
           }
         },
