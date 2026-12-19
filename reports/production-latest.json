@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-18T13:56:02.100522+00:00",
-  "commit": "204be9bb10e8a2d110c8b1e8bbf3c72101ec1c26",
+  "checked_at_utc": "2026-12-19T13:17:34.149841+00:00",
+  "commit": "fc403e06e35cf47e7d988f99138eaa7ada0875b0",
   "commit_role": "workflow_trigger_commit_not_report_publication_commit",
-  "workflow_run_id": "50309292715",
+  "workflow_run_id": "50491804492",
   "checked_production_origin": "https://gold-v22-real-data-v1.vercel.app",
   "endpoints": {
     "forecast": {
@@ -21,28 +21,28 @@
       "last_date": null,
       "data": {
         "status": "research_cme_session_hour_integrity_audited",
-        "as_of": "2026-12-18T13:55:42.000Z",
+        "as_of": "2026-12-19T13:17:13.000Z",
         "source": "Yahoo GC=F 1h proxy",
         "new_york_session_anchor": "18:00 America/New_York (17:00 CT) daily CME Globex re-open, DST aware",
         "four_hour_slots": "18-22,22-02,02-06,06-10,10-14 New York local; 14-18 session-break overlap explicitly excluded",
         "counts": {
-          "raw_hours": 13668,
-          "distinct_raw_timestamps": 13668,
-          "valid_ohlc_on_hour_nonduplicated": 10795,
-          "missing_or_invalid_ohlc": 2855,
-          "not_exact_utc_hour": 17,
-          "unclosed_current_hour": 1,
+          "raw_hours": 13682,
+          "distinct_raw_timestamps": 13682,
+          "valid_ohlc_on_hour_nonduplicated": 10804,
+          "missing_or_invalid_ohlc": 2862,
+          "not_exact_utc_hour": 16,
+          "unclosed_current_hour": 0,
           "duplicate_hour": 0,
           "duplicate_timestamp": 0,
-          "candidate_buckets": 2364,
-          "closed_session_aligned_4h": 2331,
-          "excluded_incomplete_buckets": 33,
+          "candidate_buckets": 2365,
+          "closed_session_aligned_4h": 2333,
+          "excluded_incomplete_buckets": 32,
           "excluded_nonconsecutive_buckets": 0,
           "excluded_unclosed_buckets": 0
         },
         "closed_4h_by_year": {
           "2025": 1138,
-          "2026": 1193
+          "2026": 1195
         },
         "closed_4h_by_month": [
           {
@@ -135,7 +135,7 @@
           },
           {
             "month": "2026-12",
-            "closed_4h_candles": 63
+            "closed_4h_candles": 65
           }
         ],
         "first_accepted_candle": {
@@ -150,13 +150,13 @@
         },
         "last_accepted_candle": {
           "session_date": "2026-12-17",
-          "session_slot": 2,
-          "first_hour_utc": "2026-12-18T07:00:00.000Z",
-          "close_time_utc": "2026-12-18T11:00:00.000Z",
-          "open": 3690.39990234375,
-          "high": 3693.800048828125,
-          "low": 3661,
-          "close": 3671.5
+          "session_slot": 4,
+          "first_hour_utc": "2026-12-18T15:00:00.000Z",
+          "close_time_utc": "2026-12-18T19:00:00.000Z",
+          "open": 3650.800048828125,
+          "high": 3680.89990234375,
+          "low": 3644.199951171875,
+          "close": 3672.89990234375
         },
         "latest_month": "2026-12",
         "data_quality_gate_passed_for_live_execution": false,
@@ -202,7 +202,7 @@
           },
           {
             "date": "2026-12-18",
-            "close": 106.18199920654297
+            "close": 106.29000091552734
           }
         ],
         "usable_for_full_v22_point_in_time": false,
@@ -269,30 +269,30 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 1",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "14",
-              "transaction_mtd_amt": "256",
-              "transaction_fytd_amt": "927"
+              "transaction_today_amt": "11",
+              "transaction_mtd_amt": "266",
+              "transaction_fytd_amt": "938"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 2",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "27",
-              "transaction_mtd_amt": "557",
-              "transaction_fytd_amt": "1419"
+              "transaction_today_amt": "25",
+              "transaction_mtd_amt": "583",
+              "transaction_fytd_amt": "1445"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 3",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "45",
@@ -302,41 +302,41 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 4",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "26",
-              "transaction_mtd_amt": "251",
-              "transaction_fytd_amt": "1246"
+              "transaction_today_amt": "14",
+              "transaction_mtd_amt": "265",
+              "transaction_fytd_amt": "1260"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 5",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "28",
-              "transaction_mtd_amt": "255",
-              "transaction_fytd_amt": "1187"
+              "transaction_today_amt": "26",
+              "transaction_mtd_amt": "282",
+              "transaction_fytd_amt": "1213"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 6",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "62",
-              "transaction_mtd_amt": "1226",
-              "transaction_fytd_amt": "5303"
+              "transaction_today_amt": "170",
+              "transaction_mtd_amt": "1396",
+              "transaction_fytd_amt": "5474"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 7",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "83",
@@ -346,261 +346,261 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 8",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "259",
-              "transaction_mtd_amt": "3633",
-              "transaction_fytd_amt": "15351"
+              "transaction_today_amt": "215",
+              "transaction_mtd_amt": "3848",
+              "transaction_fytd_amt": "15566"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 9",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "109",
-              "transaction_mtd_amt": "377",
-              "transaction_fytd_amt": "2075"
+              "transaction_today_amt": "35",
+              "transaction_mtd_amt": "412",
+              "transaction_fytd_amt": "2110"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 10",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "23",
-              "transaction_mtd_amt": "317",
-              "transaction_fytd_amt": "1770"
+              "transaction_today_amt": "35",
+              "transaction_mtd_amt": "352",
+              "transaction_fytd_amt": "1806"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 11",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "1",
-              "transaction_mtd_amt": "17",
-              "transaction_fytd_amt": "354"
+              "transaction_mtd_amt": "19",
+              "transaction_fytd_amt": "355"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 12",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "253",
-              "transaction_mtd_amt": "2199",
-              "transaction_fytd_amt": "15438"
+              "transaction_today_amt": "80",
+              "transaction_mtd_amt": "2279",
+              "transaction_fytd_amt": "15518"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 13",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "27",
-              "transaction_mtd_amt": "360",
-              "transaction_fytd_amt": "1613"
+              "transaction_today_amt": "26",
+              "transaction_mtd_amt": "386",
+              "transaction_fytd_amt": "1639"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 14",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "345",
-              "transaction_mtd_amt": "4252",
-              "transaction_fytd_amt": "58402"
+              "transaction_today_amt": "982",
+              "transaction_mtd_amt": "5234",
+              "transaction_fytd_amt": "59384"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 15",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "10",
-              "transaction_mtd_amt": "126",
-              "transaction_fytd_amt": "739"
+              "transaction_today_amt": "16",
+              "transaction_mtd_amt": "142",
+              "transaction_fytd_amt": "755"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 16",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1",
-              "transaction_mtd_amt": "69",
+              "transaction_today_amt": "0",
+              "transaction_mtd_amt": "70",
               "transaction_fytd_amt": "234"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 17",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2",
-              "transaction_mtd_amt": "26",
-              "transaction_fytd_amt": "829"
+              "transaction_today_amt": "3",
+              "transaction_mtd_amt": "29",
+              "transaction_fytd_amt": "832"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 18",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2",
-              "transaction_mtd_amt": "192",
-              "transaction_fytd_amt": "989"
+              "transaction_today_amt": "4",
+              "transaction_mtd_amt": "196",
+              "transaction_fytd_amt": "993"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 19",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "36",
-              "transaction_mtd_amt": "1676",
-              "transaction_fytd_amt": "5744"
+              "transaction_today_amt": "34",
+              "transaction_mtd_amt": "1710",
+              "transaction_fytd_amt": "5778"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 20",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "3",
-              "transaction_mtd_amt": "110",
-              "transaction_fytd_amt": "323"
+              "transaction_today_amt": "4",
+              "transaction_mtd_amt": "114",
+              "transaction_fytd_amt": "327"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 21",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2",
-              "transaction_mtd_amt": "27",
-              "transaction_fytd_amt": "140"
+              "transaction_today_amt": "1",
+              "transaction_mtd_amt": "28",
+              "transaction_fytd_amt": "141"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 22",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "1",
-              "transaction_mtd_amt": "65",
-              "transaction_fytd_amt": "3660"
+              "transaction_mtd_amt": "66",
+              "transaction_fytd_amt": "3661"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 23",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "5",
-              "transaction_mtd_amt": "169",
-              "transaction_fytd_amt": "386"
+              "transaction_today_amt": "4",
+              "transaction_mtd_amt": "174",
+              "transaction_fytd_amt": "390"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 24",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "3",
-              "transaction_mtd_amt": "30",
-              "transaction_fytd_amt": "118"
+              "transaction_today_amt": "4",
+              "transaction_mtd_amt": "34",
+              "transaction_fytd_amt": "123"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 25",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "66",
-              "transaction_mtd_amt": "298",
-              "transaction_fytd_amt": "1610"
+              "transaction_today_amt": "28",
+              "transaction_mtd_amt": "327",
+              "transaction_fytd_amt": "1638"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 26",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "5",
-              "transaction_mtd_amt": "101",
-              "transaction_fytd_amt": "369"
+              "transaction_today_amt": "1",
+              "transaction_mtd_amt": "102",
+              "transaction_fytd_amt": "370"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 27",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "11",
-              "transaction_fytd_amt": "2779"
+              "transaction_fytd_amt": "2780"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 28",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "120",
-              "transaction_mtd_amt": "1201",
-              "transaction_fytd_amt": "5877"
+              "transaction_today_amt": "12",
+              "transaction_mtd_amt": "1213",
+              "transaction_fytd_amt": "5889"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 29",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "8",
-              "transaction_mtd_amt": "155",
-              "transaction_fytd_amt": "364"
+              "transaction_today_amt": "1",
+              "transaction_mtd_amt": "156",
+              "transaction_fytd_amt": "365"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 30",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2",
-              "transaction_mtd_amt": "60",
-              "transaction_fytd_amt": "1241"
+              "transaction_today_amt": "11",
+              "transaction_mtd_amt": "72",
+              "transaction_fytd_amt": "1252"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 31",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "77",
@@ -610,8 +610,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 32",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -621,10 +621,10 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 33",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "-2",
+              "transaction_today_amt": "0",
               "transaction_mtd_amt": "54",
               "transaction_fytd_amt": "1254"
             }
@@ -632,8 +632,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 34",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -643,129 +643,129 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 35",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "6",
-              "transaction_mtd_amt": "136",
-              "transaction_fytd_amt": "1194"
+              "transaction_today_amt": "37",
+              "transaction_mtd_amt": "172",
+              "transaction_fytd_amt": "1230"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 36",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "3783",
-              "transaction_mtd_amt": "91331",
-              "transaction_fytd_amt": "118250"
+              "transaction_today_amt": "451",
+              "transaction_mtd_amt": "91782",
+              "transaction_fytd_amt": "118701"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 37",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "25",
-              "transaction_mtd_amt": "846",
-              "transaction_fytd_amt": "4086"
+              "transaction_mtd_amt": "871",
+              "transaction_fytd_amt": "4110"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 38",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "1",
-              "transaction_mtd_amt": "23",
-              "transaction_fytd_amt": "726"
+              "transaction_mtd_amt": "24",
+              "transaction_fytd_amt": "727"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 39",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "23",
-              "transaction_mtd_amt": "561",
-              "transaction_fytd_amt": "2595"
+              "transaction_today_amt": "16",
+              "transaction_mtd_amt": "576",
+              "transaction_fytd_amt": "2611"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 40",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "30",
-              "transaction_mtd_amt": "3965",
-              "transaction_fytd_amt": "18382"
+              "transaction_today_amt": "25",
+              "transaction_mtd_amt": "3989",
+              "transaction_fytd_amt": "18407"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 41",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "966",
-              "transaction_mtd_amt": "10167",
-              "transaction_fytd_amt": "59165"
+              "transaction_today_amt": "766",
+              "transaction_mtd_amt": "10932",
+              "transaction_fytd_amt": "59931"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 42",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "649",
-              "transaction_mtd_amt": "3320",
-              "transaction_fytd_amt": "22522"
+              "transaction_today_amt": "359",
+              "transaction_mtd_amt": "3680",
+              "transaction_fytd_amt": "22881"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 43",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "18",
-              "transaction_mtd_amt": "297",
-              "transaction_fytd_amt": "1468"
+              "transaction_today_amt": "2",
+              "transaction_mtd_amt": "299",
+              "transaction_fytd_amt": "1470"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 44",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "29844",
-              "transaction_mtd_amt": "187461",
-              "transaction_fytd_amt": "765258"
+              "transaction_today_amt": "9525",
+              "transaction_mtd_amt": "196985",
+              "transaction_fytd_amt": "774783"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 45",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "66",
-              "transaction_mtd_amt": "495",
-              "transaction_fytd_amt": "2185"
+              "transaction_today_amt": "32",
+              "transaction_mtd_amt": "527",
+              "transaction_fytd_amt": "2217"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 46",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -775,21 +775,21 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 47",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "3",
-              "transaction_mtd_amt": "21",
-              "transaction_fytd_amt": "272"
+              "transaction_today_amt": "2",
+              "transaction_mtd_amt": "22",
+              "transaction_fytd_amt": "274"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 48",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "0",
+              "transaction_today_amt": "1",
               "transaction_mtd_amt": "200",
               "transaction_fytd_amt": "381"
             }
@@ -797,30 +797,30 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 49",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "4",
-              "transaction_mtd_amt": "71",
-              "transaction_fytd_amt": "342"
+              "transaction_today_amt": "10",
+              "transaction_mtd_amt": "81",
+              "transaction_fytd_amt": "352"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 50",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "3",
-              "transaction_mtd_amt": "663",
-              "transaction_fytd_amt": "1956"
+              "transaction_today_amt": "1",
+              "transaction_mtd_amt": "665",
+              "transaction_fytd_amt": "1958"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 51",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "1",
@@ -830,10 +830,10 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 52",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "257",
+              "transaction_today_amt": "0",
               "transaction_mtd_amt": "854",
               "transaction_fytd_amt": "3005"
             }
@@ -841,54 +841,54 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 53",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "122",
-              "transaction_mtd_amt": "2929",
-              "transaction_fytd_amt": "17894"
+              "transaction_today_amt": "5",
+              "transaction_mtd_amt": "2935",
+              "transaction_fytd_amt": "17900"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 54",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2",
-              "transaction_mtd_amt": "36",
-              "transaction_fytd_amt": "427"
+              "transaction_today_amt": "7",
+              "transaction_mtd_amt": "43",
+              "transaction_fytd_amt": "434"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 55",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "-1",
-              "transaction_mtd_amt": "64",
-              "transaction_fytd_amt": "519"
+              "transaction_today_amt": "10",
+              "transaction_mtd_amt": "74",
+              "transaction_fytd_amt": "529"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 56",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1",
-              "transaction_mtd_amt": "66",
-              "transaction_fytd_amt": "608"
+              "transaction_today_amt": "0",
+              "transaction_mtd_amt": "67",
+              "transaction_fytd_amt": "609"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 57",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "21",
+              "transaction_today_amt": "0",
               "transaction_mtd_amt": "21",
               "transaction_fytd_amt": "1299"
             }
@@ -896,8 +896,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 58",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "10",
@@ -907,43 +907,43 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 59",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1122",
-              "transaction_mtd_amt": "4131",
-              "transaction_fytd_amt": "11238"
+              "transaction_today_amt": "118",
+              "transaction_mtd_amt": "4249",
+              "transaction_fytd_amt": "11356"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 60",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "41",
-              "transaction_mtd_amt": "208",
-              "transaction_fytd_amt": "635"
+              "transaction_today_amt": "11",
+              "transaction_mtd_amt": "219",
+              "transaction_fytd_amt": "646"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 61",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "3",
-              "transaction_mtd_amt": "192",
-              "transaction_fytd_amt": "623"
+              "transaction_today_amt": "7",
+              "transaction_mtd_amt": "199",
+              "transaction_fytd_amt": "630"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 62",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "0",
+              "transaction_today_amt": "1",
               "transaction_mtd_amt": "3",
               "transaction_fytd_amt": "15"
             }
@@ -951,8 +951,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 63",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "4",
@@ -962,8 +962,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 64",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "1",
@@ -973,8 +973,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 65",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "4",
@@ -984,8 +984,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 66",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -995,19 +995,19 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 67",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "14",
-              "transaction_mtd_amt": "114",
-              "transaction_fytd_amt": "526"
+              "transaction_today_amt": "1",
+              "transaction_mtd_amt": "115",
+              "transaction_fytd_amt": "527"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 68",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "53",
@@ -1017,8 +1017,8 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 69",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "1",
@@ -1028,41 +1028,41 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 70",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "8",
-              "transaction_mtd_amt": "55",
-              "transaction_fytd_amt": "252"
+              "transaction_today_amt": "4",
+              "transaction_mtd_amt": "59",
+              "transaction_fytd_amt": "257"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 71",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "86",
-              "transaction_mtd_amt": "1139",
-              "transaction_fytd_amt": "4840"
+              "transaction_today_amt": "78",
+              "transaction_mtd_amt": "1217",
+              "transaction_fytd_amt": "4918"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 72",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "4",
-              "transaction_mtd_amt": "55",
-              "transaction_fytd_amt": "244"
+              "transaction_today_amt": "3",
+              "transaction_mtd_amt": "58",
+              "transaction_fytd_amt": "247"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 73",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -1072,206 +1072,206 @@
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 74",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "6",
-              "transaction_mtd_amt": "213",
-              "transaction_fytd_amt": "6275"
+              "transaction_today_amt": "16",
+              "transaction_mtd_amt": "229",
+              "transaction_fytd_amt": "6291"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 75",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "380",
-              "transaction_mtd_amt": "5942",
-              "transaction_fytd_amt": "23283"
+              "transaction_today_amt": "358",
+              "transaction_mtd_amt": "6300",
+              "transaction_fytd_amt": "23641"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 76",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "9",
-              "transaction_mtd_amt": "42",
-              "transaction_fytd_amt": "276"
+              "transaction_today_amt": "2",
+              "transaction_mtd_amt": "45",
+              "transaction_fytd_amt": "278"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 77",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "8",
-              "transaction_mtd_amt": "137",
-              "transaction_fytd_amt": "647"
+              "transaction_today_amt": "17",
+              "transaction_mtd_amt": "155",
+              "transaction_fytd_amt": "665"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Deposits | II | Deposits and Withdrawals of Operating Cash | 79",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1459",
-              "transaction_mtd_amt": "1604750",
-              "transaction_fytd_amt": "7809392"
+              "transaction_today_amt": "290259",
+              "transaction_mtd_amt": "1895008",
+              "transaction_fytd_amt": "8099651"
             }
           },
           {
             "label": "Treasury General Account Total Deposits | Deposits | II | Deposits and Withdrawals of Operating Cash | 80",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "40402",
-              "transaction_mtd_amt": "1938856",
-              "transaction_fytd_amt": "9018300"
+              "transaction_today_amt": "303895",
+              "transaction_mtd_amt": "2242752",
+              "transaction_fytd_amt": "9322196"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 81",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "83",
-              "transaction_mtd_amt": "1834",
-              "transaction_fytd_amt": "7548"
+              "transaction_today_amt": "93",
+              "transaction_mtd_amt": "1927",
+              "transaction_fytd_amt": "7642"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 82",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "121",
-              "transaction_mtd_amt": "1957",
-              "transaction_fytd_amt": "7416"
+              "transaction_today_amt": "112",
+              "transaction_mtd_amt": "2069",
+              "transaction_fytd_amt": "7527"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 83",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "84",
-              "transaction_mtd_amt": "1621",
-              "transaction_fytd_amt": "15960"
+              "transaction_today_amt": "78",
+              "transaction_mtd_amt": "1699",
+              "transaction_fytd_amt": "16038"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 84",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "72",
-              "transaction_mtd_amt": "1020",
-              "transaction_fytd_amt": "8947"
+              "transaction_today_amt": "170",
+              "transaction_mtd_amt": "1190",
+              "transaction_fytd_amt": "9117"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 85",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "6",
-              "transaction_mtd_amt": "107",
-              "transaction_fytd_amt": "539"
+              "transaction_mtd_amt": "113",
+              "transaction_fytd_amt": "545"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 86",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "29",
-              "transaction_mtd_amt": "717",
-              "transaction_fytd_amt": "3003"
+              "transaction_today_amt": "98",
+              "transaction_mtd_amt": "816",
+              "transaction_fytd_amt": "3102"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 87",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "337",
-              "transaction_mtd_amt": "4506",
-              "transaction_fytd_amt": "19397"
+              "transaction_today_amt": "258",
+              "transaction_mtd_amt": "4763",
+              "transaction_fytd_amt": "19655"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 88",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "31",
-              "transaction_mtd_amt": "427",
-              "transaction_fytd_amt": "1725"
+              "transaction_today_amt": "21",
+              "transaction_mtd_amt": "448",
+              "transaction_fytd_amt": "1746"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 89",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "52",
-              "transaction_mtd_amt": "447",
-              "transaction_fytd_amt": "2252"
+              "transaction_today_amt": "387",
+              "transaction_mtd_amt": "834",
+              "transaction_fytd_amt": "2640"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 90",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2086",
-              "transaction_mtd_amt": "33250",
-              "transaction_fytd_amt": "125631"
+              "transaction_today_amt": "3409",
+              "transaction_mtd_amt": "36659",
+              "transaction_fytd_amt": "129040"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 91",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "96",
-              "transaction_mtd_amt": "1654",
-              "transaction_fytd_amt": "7677"
+              "transaction_today_amt": "148",
+              "transaction_mtd_amt": "1802",
+              "transaction_fytd_amt": "7825"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 92",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "10",
-              "transaction_mtd_amt": "9559",
-              "transaction_fytd_amt": "28700"
+              "transaction_today_amt": "9",
+              "transaction_mtd_amt": "9568",
+              "transaction_fytd_amt": "28710"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 93",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "6206",
@@ -1281,107 +1281,107 @@
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 94",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "583",
-              "transaction_mtd_amt": "5942",
-              "transaction_fytd_amt": "29314"
+              "transaction_today_amt": "923",
+              "transaction_mtd_amt": "6866",
+              "transaction_fytd_amt": "30237"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 95",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "348",
-              "transaction_mtd_amt": "2979",
-              "transaction_fytd_amt": "13924"
+              "transaction_today_amt": "283",
+              "transaction_mtd_amt": "3263",
+              "transaction_fytd_amt": "14207"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 96",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "42",
-              "transaction_mtd_amt": "358",
-              "transaction_fytd_amt": "1569"
+              "transaction_today_amt": "31",
+              "transaction_mtd_amt": "389",
+              "transaction_fytd_amt": "1599"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 97",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "30",
-              "transaction_mtd_amt": "449",
-              "transaction_fytd_amt": "2140"
+              "transaction_today_amt": "53",
+              "transaction_mtd_amt": "502",
+              "transaction_fytd_amt": "2194"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 98",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1309",
-              "transaction_mtd_amt": "28409",
-              "transaction_fytd_amt": "106749"
+              "transaction_today_amt": "1117",
+              "transaction_mtd_amt": "29526",
+              "transaction_fytd_amt": "107865"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 99",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1325",
-              "transaction_mtd_amt": "40715",
-              "transaction_fytd_amt": "148560"
+              "transaction_today_amt": "1134",
+              "transaction_mtd_amt": "41849",
+              "transaction_fytd_amt": "149694"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 100",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2790",
-              "transaction_mtd_amt": "45290",
-              "transaction_fytd_amt": "162644"
+              "transaction_today_amt": "4800",
+              "transaction_mtd_amt": "50090",
+              "transaction_fytd_amt": "167444"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 101",
             "count": 56,
-            "first_date": "2026-09-25",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-28",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "68",
-              "transaction_mtd_amt": "673",
-              "transaction_fytd_amt": "2862"
+              "transaction_today_amt": "47",
+              "transaction_mtd_amt": "720",
+              "transaction_fytd_amt": "2909"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 102",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "14",
-              "transaction_mtd_amt": "718",
-              "transaction_fytd_amt": "4713"
+              "transaction_today_amt": "21",
+              "transaction_mtd_amt": "739",
+              "transaction_fytd_amt": "4734"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 103",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -1391,8 +1391,8 @@
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 104",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "9135",
@@ -1402,188 +1402,188 @@
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 105",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "102",
-              "transaction_mtd_amt": "2161",
-              "transaction_fytd_amt": "8840"
+              "transaction_today_amt": "161",
+              "transaction_mtd_amt": "2322",
+              "transaction_fytd_amt": "9001"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 106",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "51",
-              "transaction_mtd_amt": "527",
-              "transaction_fytd_amt": "1883"
+              "transaction_today_amt": "38",
+              "transaction_mtd_amt": "565",
+              "transaction_fytd_amt": "1920"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 107",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "90",
-              "transaction_mtd_amt": "1337",
-              "transaction_fytd_amt": "5225"
+              "transaction_today_amt": "115",
+              "transaction_mtd_amt": "1452",
+              "transaction_fytd_amt": "5340"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 108",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "223",
-              "transaction_mtd_amt": "2529",
-              "transaction_fytd_amt": "10004"
+              "transaction_today_amt": "137",
+              "transaction_mtd_amt": "2666",
+              "transaction_fytd_amt": "10140"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 109",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "34",
-              "transaction_mtd_amt": "1463",
-              "transaction_fytd_amt": "5884"
+              "transaction_today_amt": "61",
+              "transaction_mtd_amt": "1524",
+              "transaction_fytd_amt": "5945"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 110",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "79",
-              "transaction_mtd_amt": "1001",
-              "transaction_fytd_amt": "3570"
+              "transaction_today_amt": "27",
+              "transaction_mtd_amt": "1028",
+              "transaction_fytd_amt": "3597"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 111",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "102",
-              "transaction_mtd_amt": "1360",
-              "transaction_fytd_amt": "4965"
+              "transaction_today_amt": "109",
+              "transaction_mtd_amt": "1469",
+              "transaction_fytd_amt": "5073"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 112",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "73",
-              "transaction_mtd_amt": "3736",
-              "transaction_fytd_amt": "20274"
+              "transaction_today_amt": "12",
+              "transaction_mtd_amt": "3747",
+              "transaction_fytd_amt": "20286"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 113",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "104",
-              "transaction_mtd_amt": "1954",
-              "transaction_fytd_amt": "6091"
+              "transaction_today_amt": "207",
+              "transaction_mtd_amt": "2160",
+              "transaction_fytd_amt": "6298"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 114",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "9",
-              "transaction_mtd_amt": "103",
-              "transaction_fytd_amt": "547"
+              "transaction_today_amt": "49",
+              "transaction_mtd_amt": "152",
+              "transaction_fytd_amt": "596"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 115",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "129",
-              "transaction_mtd_amt": "6194",
-              "transaction_fytd_amt": "20801"
+              "transaction_today_amt": "116",
+              "transaction_mtd_amt": "6310",
+              "transaction_fytd_amt": "20917"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 116",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "69",
-              "transaction_mtd_amt": "871",
-              "transaction_fytd_amt": "3693"
+              "transaction_today_amt": "62",
+              "transaction_mtd_amt": "933",
+              "transaction_fytd_amt": "3755"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 117",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "28",
-              "transaction_mtd_amt": "701",
-              "transaction_fytd_amt": "4126"
+              "transaction_today_amt": "51",
+              "transaction_mtd_amt": "752",
+              "transaction_fytd_amt": "4177"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 118",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "29",
-              "transaction_mtd_amt": "306",
-              "transaction_fytd_amt": "1209"
+              "transaction_today_amt": "19",
+              "transaction_mtd_amt": "325",
+              "transaction_fytd_amt": "1227"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 119",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "4",
-              "transaction_mtd_amt": "91",
-              "transaction_fytd_amt": "532"
+              "transaction_today_amt": "18",
+              "transaction_mtd_amt": "110",
+              "transaction_fytd_amt": "550"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 120",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "9",
-              "transaction_mtd_amt": "181",
-              "transaction_fytd_amt": "863"
+              "transaction_today_amt": "21",
+              "transaction_mtd_amt": "203",
+              "transaction_fytd_amt": "884"
             }
           },
           {
             "label": "Treasury General Account (TGA) | Withdrawals | II | Deposits and Withdrawals of Operating Cash | 121",
             "count": 55,
-            "first_date": "2026-09-28",
-            "last_date": "2026-12-16",
+            "first_date": "2026-09-29",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "78",
-              "transaction_mtd_amt": "979",
-              "transaction_fytd_amt": "5095"
+              "transaction_today_amt": "96",
+              "transaction_mtd_amt": "1075",
+              "transaction_fytd_amt": "5191"
             }
           }
         ],
@@ -1642,11 +1642,11 @@
           ]
         },
         "coverage": {
-          "rows_in_source": 17066,
-          "report_dates_seen": 742,
-          "complete_days": 742,
+          "rows_in_source": 17089,
+          "report_dates_seen": 743,
+          "complete_days": 743,
           "first_date": "2024-01-02",
-          "last_date": "2026-12-16",
+          "last_date": "2026-12-17",
           "per_year": {
             "2024": {
               "report_days": 251,
@@ -1665,16 +1665,16 @@
               "days_net_negative": 166
             },
             "2026": {
-              "report_days": 241,
-              "total_market_bills_net_usd_billions": 1026.956,
-              "total_market_notes_bonds_net_usd_billions": 1141.567,
-              "subtotal_net_usd_billions": 2168.523,
+              "report_days": 242,
+              "total_market_bills_net_usd_billions": 1024.974,
+              "total_market_notes_bonds_net_usd_billions": 1129.067,
+              "subtotal_net_usd_billions": 2154.041,
               "days_net_positive": 97,
-              "days_net_negative": 144
+              "days_net_negative": 145
             }
           },
           "faults": {
-            "other_ignored": 11872,
+            "other_ignored": 11888,
             "bad_market": 0,
             "bad_category": 0,
             "missing_amount": 0,
@@ -1683,12 +1683,6 @@
           }
         },
         "recent_realized_ledger": [
-          {
-            "record_date": "2026-12-07",
-            "realized_bills_net_usd_billions": -0.009,
-            "realized_notes_bonds_net_usd_billions": 0,
-            "realized_subtotal_usd_billions": -0.009
-          },
           {
             "record_date": "2026-12-08",
             "realized_bills_net_usd_billions": -14.827,
@@ -1730,6 +1724,12 @@
             "realized_bills_net_usd_billions": -0.019,
             "realized_notes_bonds_net_usd_billions": -0.001,
             "realized_subtotal_usd_billions": -0.02
+          },
+          {
+            "record_date": "2026-12-17",
+            "realized_bills_net_usd_billions": -1.982,
+            "realized_notes_bonds_net_usd_billions": -12.5,
+            "realized_subtotal_usd_billions": -14.482
           }
         ],
         "full_v22_fiscal_forecast_ready": false,
@@ -1786,13 +1786,6 @@
           "v22-ohlc-integrity"
         ],
         "checks": {
-          "tga-identity": {
-            "http_status": 200,
-            "valid": true,
-            "failure_type": null,
-            "source_as_of": "2026-12-16",
-            "error": null
-          },
           "v22-dxy-audit": {
             "http_status": 200,
             "valid": true,
@@ -1804,21 +1797,28 @@
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-16",
+            "source_as_of": "2026-12-17",
             "error": null
           },
-          "v22-ohlc-integrity": {
+          "tga-identity": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-18T13:55:17.000Z",
+            "source_as_of": "2026-12-17",
             "error": null
           },
           "forecast": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-16",
+            "source_as_of": "2026-12-17",
+            "error": null
+          },
+          "v22-ohlc-integrity": {
+            "http_status": 200,
+            "valid": true,
+            "failure_type": null,
+            "source_as_of": "2026-12-19T13:16:50.000Z",
             "error": null
           },
           "v22-cot-audit": {
@@ -1832,7 +1832,7 @@
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-16",
+            "source_as_of": "2026-12-17",
             "error": null
           },
           "holdout-backtest": {
@@ -1846,7 +1846,7 @@
             "http_status": 200,
             "valid": false,
             "failure_type": "source_validation_failed",
-            "source_as_of": "2026-12-18T13:55:28.659Z",
+            "source_as_of": "2026-12-19T13:17:01.453Z",
             "error": "v22_source_feasibility_audit"
           }
         },
@@ -1879,8 +1879,8 @@
         "execution": "second subsequent futures daily open; exit two sessions later",
         "assumed_roundtrip_cost_bps": 10,
         "overall": {
-          "trades": 498,
-          "win_rate_pct": 45.8,
+          "trades": 499,
+          "win_rate_pct": 45.9,
           "average_net_return_pct": -0.229
         },
         "by_year": {
@@ -1900,9 +1900,9 @@
             "average_net_return_pct": -0.244
           },
           "2026": {
-            "trades": 121,
-            "win_rate_pct": 47.9,
-            "average_net_return_pct": -0.387
+            "trades": 122,
+            "win_rate_pct": 48.4,
+            "average_net_return_pct": -0.383
           }
         },
         "non_overlapping_portfolio": {
@@ -1936,15 +1936,6 @@
           }
         },
         "recent_trades": [
-          {
-            "signal_date": "2026-11-24",
-            "entry_date": "2026-11-27",
-            "exit_date": "2026-12-01",
-            "side": 1,
-            "forecast_tga_delta_usd_billions": -26.71,
-            "gross_return_pct": 1.746,
-            "net_return_pct": 1.646
-          },
           {
             "signal_date": "2026-11-27",
             "entry_date": "2026-12-01",
@@ -2007,6 +1998,15 @@
             "forecast_tga_delta_usd_billions": 18.16,
             "gross_return_pct": 0.282,
             "net_return_pct": 0.182
+          },
+          {
+            "signal_date": "2026-12-14",
+            "entry_date": "2026-12-16",
+            "exit_date": "2026-12-18",
+            "side": -1,
+            "forecast_tga_delta_usd_billions": 6.84,
+            "gross_return_pct": 0.201,
+            "net_return_pct": 0.101
           }
         ],
         "limitations": [
@@ -2295,7 +2295,7 @@
     "horizon-backtest": {
       "status": "historical_walk_forward_baselines_only",
       "error": null,
-      "observations": 1169,
+      "observations": 1170,
       "first_date": null,
       "last_date": null,
       "data": null
@@ -2380,21 +2380,32 @@
         ],
         "categories": [
           {
+            "category": "Issues | Marketable | Notes | null | IIIA | Public Debt Transactions | 3",
+            "count": 435,
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
+            "example_amounts": {
+              "transaction_today_amt": "0",
+              "transaction_mtd_amt": "96987",
+              "transaction_fytd_amt": "830014"
+            }
+          },
+          {
             "category": "Issues | Marketable | Bills | Regular Series | IIIA | Public Debt Transactions | 1",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "-19",
-              "transaction_mtd_amt": "1467538",
-              "transaction_fytd_amt": "6770073"
+              "transaction_today_amt": "287891",
+              "transaction_mtd_amt": "1755429",
+              "transaction_fytd_amt": "7057964"
             }
           },
           {
             "category": "Issues | Marketable | Bills | Cash Management Series | IIIA | Public Debt Transactions | 2",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -2402,21 +2413,10 @@
             }
           },
           {
-            "category": "Issues | Marketable | Notes | null | IIIA | Public Debt Transactions | 3",
-            "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
-            "example_amounts": {
-              "transaction_today_amt": "-1",
-              "transaction_mtd_amt": "96987",
-              "transaction_fytd_amt": "830014"
-            }
-          },
-          {
             "category": "Issues | Marketable | Bonds | null | IIIA | Public Debt Transactions | 4",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "22000",
@@ -2426,19 +2426,19 @@
           {
             "category": "Issues | Marketable | Inflation-Protected Securities Increment | null | IIIA | Public Debt Transactions | 5",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "121",
-              "transaction_mtd_amt": "2223",
-              "transaction_fytd_amt": "21468"
+              "transaction_today_amt": "120",
+              "transaction_mtd_amt": "2343",
+              "transaction_fytd_amt": "21588"
             }
           },
           {
             "category": "Issues | Marketable | Federal Financing Bank | null | IIIA | Public Debt Transactions | 6",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -2448,41 +2448,41 @@
           {
             "category": "Issues | Nonmarketable | United States Savings Securities | Cash Issue Price | IIIA | Public Debt Transactions | 7",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "12",
-              "transaction_mtd_amt": "146",
-              "transaction_fytd_amt": "732"
+              "transaction_mtd_amt": "158",
+              "transaction_fytd_amt": "743"
             }
           },
           {
             "category": "Issues | Nonmarketable | United States Savings Securities | Interest Increment | IIIA | Public Debt Transactions | 8",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1",
-              "transaction_mtd_amt": "429",
-              "transaction_fytd_amt": "1273"
+              "transaction_today_amt": "2",
+              "transaction_mtd_amt": "431",
+              "transaction_fytd_amt": "1275"
             }
           },
           {
             "category": "Issues | Nonmarketable | Government Account Series | null | IIIA | Public Debt Transactions | 9",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "643041",
-              "transaction_mtd_amt": "8171301",
-              "transaction_fytd_amt": "37275085"
+              "transaction_today_amt": "643168",
+              "transaction_mtd_amt": "8814470",
+              "transaction_fytd_amt": "37918253"
             }
           },
           {
             "category": "Issues | Nonmarketable | Domestic Series | null | IIIA | Public Debt Transactions | 10",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -2492,8 +2492,8 @@
           {
             "category": "Issues | Nonmarketable | Foreign Series | null | IIIA | Public Debt Transactions | 11",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -2503,52 +2503,52 @@
           {
             "category": "Issues | Nonmarketable | State and Local Series | null | IIIA | Public Debt Transactions | 12",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "438",
-              "transaction_mtd_amt": "4412",
-              "transaction_fytd_amt": "25333"
+              "transaction_today_amt": "3443",
+              "transaction_mtd_amt": "7854",
+              "transaction_fytd_amt": "28776"
             }
           },
           {
             "category": "Issues | Nonmarketable | Other | null | IIIA | Public Debt Transactions | 13",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1030",
-              "transaction_mtd_amt": "27072",
-              "transaction_fytd_amt": "114134"
+              "transaction_today_amt": "2473",
+              "transaction_mtd_amt": "29545",
+              "transaction_fytd_amt": "116606"
             }
           },
           {
             "category": "Redemptions | Marketable | Bills | null | IIIA | Public Debt Transactions | 15",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "0",
-              "transaction_mtd_amt": "1501898",
-              "transaction_fytd_amt": "6354004"
+              "transaction_today_amt": "289873",
+              "transaction_mtd_amt": "1791771",
+              "transaction_fytd_amt": "6643877"
             }
           },
           {
             "category": "Redemptions | Marketable | Notes | null | IIIA | Public Debt Transactions | 16",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "0",
-              "transaction_mtd_amt": "62499",
-              "transaction_fytd_amt": "683266"
+              "transaction_today_amt": "12500",
+              "transaction_mtd_amt": "74999",
+              "transaction_fytd_amt": "695766"
             }
           },
           {
             "category": "Redemptions | Marketable | Bonds | null | IIIA | Public Debt Transactions | 17",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "6910",
@@ -2558,8 +2558,8 @@
           {
             "category": "Redemptions | Marketable | Federal Financing Bank | null | IIIA | Public Debt Transactions | 18",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -2569,30 +2569,30 @@
           {
             "category": "Redemptions | Nonmarketable | United States Savings Securities | null | IIIA | Public Debt Transactions | 19",
             "count": 435,
-            "first_date": "2025-03-25",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-26",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "39",
-              "transaction_mtd_amt": "2516",
-              "transaction_fytd_amt": "5349"
+              "transaction_mtd_amt": "2554",
+              "transaction_fytd_amt": "5388"
             }
           },
           {
             "category": "Redemptions | Nonmarketable | Government Account Series | null | IIIA | Public Debt Transactions | 20",
             "count": 434,
-            "first_date": "2025-03-26",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-27",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "666604",
-              "transaction_mtd_amt": "8222732",
-              "transaction_fytd_amt": "37249967"
+              "transaction_today_amt": "636305",
+              "transaction_mtd_amt": "8859036",
+              "transaction_fytd_amt": "37886272"
             }
           },
           {
             "category": "Redemptions | Nonmarketable | Domestic Series | null | IIIA | Public Debt Transactions | 21",
             "count": 434,
-            "first_date": "2025-03-26",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-27",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -2602,8 +2602,8 @@
           {
             "category": "Redemptions | Nonmarketable | Foreign Series | null | IIIA | Public Debt Transactions | 22",
             "count": 434,
-            "first_date": "2025-03-26",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-27",
+            "last_date": "2026-12-17",
             "example_amounts": {
               "transaction_today_amt": "0",
               "transaction_mtd_amt": "0",
@@ -2613,23 +2613,23 @@
           {
             "category": "Redemptions | Nonmarketable | State and Local Series | null | IIIA | Public Debt Transactions | 23",
             "count": 434,
-            "first_date": "2025-03-26",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-27",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "2001",
-              "transaction_mtd_amt": "10670",
-              "transaction_fytd_amt": "35624"
+              "transaction_today_amt": "280",
+              "transaction_mtd_amt": "10950",
+              "transaction_fytd_amt": "35904"
             }
           },
           {
             "category": "Redemptions | Nonmarketable | Other | null | IIIA | Public Debt Transactions | 24",
             "count": 434,
-            "first_date": "2025-03-26",
-            "last_date": "2026-12-16",
+            "first_date": "2025-03-27",
+            "last_date": "2026-12-17",
             "example_amounts": {
-              "transaction_today_amt": "1030",
-              "transaction_mtd_amt": "27202",
-              "transaction_fytd_amt": "114173"
+              "transaction_today_amt": "2461",
+              "transaction_mtd_amt": "29663",
+              "transaction_fytd_amt": "116634"
             }
           }
         ],
@@ -2667,27 +2667,27 @@
             "duplicate_auction_identity": 0,
             "bad_date_order": 0
           },
-          "realized_dts": 742
+          "realized_dts": 743
         },
         "by_horizon": {
           "D+1": {
             "earlier_results_only_proxy": {
-              "samples": 471,
-              "known_event_samples": 187,
-              "known_event_coverage_pct": 39.7,
-              "auction_known_proxy_mae_usd_billions": 29.74,
-              "zero_baseline_mae_usd_billions": 9.464,
-              "mae_vs_zero_improvement_pct": -214.3,
-              "direction_match_all_samples_pct": 25.7
+              "samples": 472,
+              "known_event_samples": 188,
+              "known_event_coverage_pct": 39.8,
+              "auction_known_proxy_mae_usd_billions": 30.062,
+              "zero_baseline_mae_usd_billions": 9.448,
+              "mae_vs_zero_improvement_pct": -218.2,
+              "direction_match_all_samples_pct": 25.8
             },
             "announced_offerings_proxy": {
-              "samples": 471,
-              "known_event_samples": 189,
-              "known_event_coverage_pct": 40.1,
-              "auction_known_proxy_mae_usd_billions": 10.397,
-              "zero_baseline_mae_usd_billions": 9.464,
-              "mae_vs_zero_improvement_pct": -9.9,
-              "direction_match_all_samples_pct": 34.6
+              "samples": 472,
+              "known_event_samples": 190,
+              "known_event_coverage_pct": 40.3,
+              "auction_known_proxy_mae_usd_billions": 10.76,
+              "zero_baseline_mae_usd_billions": 9.448,
+              "mae_vs_zero_improvement_pct": -13.9,
+              "direction_match_all_samples_pct": 34.7
             },
             "by_year": {
               "2025": {
@@ -2712,43 +2712,43 @@
               },
               "2026": {
                 "earlier_results_only_proxy": {
-                  "samples": 232,
-                  "known_event_samples": 92,
-                  "known_event_coverage_pct": 39.7,
-                  "auction_known_proxy_mae_usd_billions": 37.361,
-                  "zero_baseline_mae_usd_billions": 8.836,
-                  "mae_vs_zero_improvement_pct": -322.8,
-                  "direction_match_all_samples_pct": 22.8
+                  "samples": 233,
+                  "known_event_samples": 93,
+                  "known_event_coverage_pct": 39.9,
+                  "auction_known_proxy_mae_usd_billions": 37.981,
+                  "zero_baseline_mae_usd_billions": 8.807,
+                  "mae_vs_zero_improvement_pct": -331.3,
+                  "direction_match_all_samples_pct": 23.2
                 },
                 "announced_offerings_proxy": {
-                  "samples": 232,
-                  "known_event_samples": 93,
-                  "known_event_coverage_pct": 40.1,
-                  "auction_known_proxy_mae_usd_billions": 18.702,
-                  "zero_baseline_mae_usd_billions": 8.836,
-                  "mae_vs_zero_improvement_pct": -111.6,
-                  "direction_match_all_samples_pct": 29.3
+                  "samples": 233,
+                  "known_event_samples": 94,
+                  "known_event_coverage_pct": 40.3,
+                  "auction_known_proxy_mae_usd_billions": 19.401,
+                  "zero_baseline_mae_usd_billions": 8.807,
+                  "mae_vs_zero_improvement_pct": -120.3,
+                  "direction_match_all_samples_pct": 29.6
                 }
               }
             }
           },
           "D+3": {
             "earlier_results_only_proxy": {
-              "samples": 431,
-              "known_event_samples": 431,
+              "samples": 432,
+              "known_event_samples": 432,
               "known_event_coverage_pct": 100,
-              "auction_known_proxy_mae_usd_billions": 221.827,
-              "zero_baseline_mae_usd_billions": 27.827,
-              "mae_vs_zero_improvement_pct": -697.2,
-              "direction_match_all_samples_pct": 40.8
+              "auction_known_proxy_mae_usd_billions": 222.136,
+              "zero_baseline_mae_usd_billions": 27.803,
+              "mae_vs_zero_improvement_pct": -699,
+              "direction_match_all_samples_pct": 41
             },
             "announced_offerings_proxy": {
-              "samples": 431,
-              "known_event_samples": 431,
+              "samples": 432,
+              "known_event_samples": 432,
               "known_event_coverage_pct": 100,
-              "auction_known_proxy_mae_usd_billions": 30.497,
-              "zero_baseline_mae_usd_billions": 27.827,
-              "mae_vs_zero_improvement_pct": -9.6,
+              "auction_known_proxy_mae_usd_billions": 31.249,
+              "zero_baseline_mae_usd_billions": 27.803,
+              "mae_vs_zero_improvement_pct": -12.4,
               "direction_match_all_samples_pct": 86.1
             },
             "by_year": {
@@ -2774,44 +2774,44 @@
               },
               "2026": {
                 "earlier_results_only_proxy": {
-                  "samples": 214,
-                  "known_event_samples": 214,
+                  "samples": 215,
+                  "known_event_samples": 215,
                   "known_event_coverage_pct": 100,
-                  "auction_known_proxy_mae_usd_billions": 238.898,
-                  "zero_baseline_mae_usd_billions": 26.262,
-                  "mae_vs_zero_improvement_pct": -809.7,
-                  "direction_match_all_samples_pct": 36.9
+                  "auction_known_proxy_mae_usd_billions": 239.441,
+                  "zero_baseline_mae_usd_billions": 26.221,
+                  "mae_vs_zero_improvement_pct": -813.2,
+                  "direction_match_all_samples_pct": 37.2
                 },
                 "announced_offerings_proxy": {
-                  "samples": 214,
-                  "known_event_samples": 214,
+                  "samples": 215,
+                  "known_event_samples": 215,
                   "known_event_coverage_pct": 100,
-                  "auction_known_proxy_mae_usd_billions": 54.222,
-                  "zero_baseline_mae_usd_billions": 26.262,
-                  "mae_vs_zero_improvement_pct": -106.5,
-                  "direction_match_all_samples_pct": 75.7
+                  "auction_known_proxy_mae_usd_billions": 55.624,
+                  "zero_baseline_mae_usd_billions": 26.221,
+                  "mae_vs_zero_improvement_pct": -112.1,
+                  "direction_match_all_samples_pct": 75.8
                 }
               }
             }
           },
           "D+5": {
             "earlier_results_only_proxy": {
-              "samples": 392,
-              "known_event_samples": 392,
+              "samples": 393,
+              "known_event_samples": 393,
               "known_event_coverage_pct": 100,
-              "auction_known_proxy_mae_usd_billions": 430.653,
-              "zero_baseline_mae_usd_billions": 44.999,
-              "mae_vs_zero_improvement_pct": -857,
-              "direction_match_all_samples_pct": 42.3
+              "auction_known_proxy_mae_usd_billions": 430.462,
+              "zero_baseline_mae_usd_billions": 44.929,
+              "mae_vs_zero_improvement_pct": -858.1,
+              "direction_match_all_samples_pct": 42.5
             },
             "announced_offerings_proxy": {
-              "samples": 392,
-              "known_event_samples": 392,
+              "samples": 393,
+              "known_event_samples": 393,
               "known_event_coverage_pct": 100,
-              "auction_known_proxy_mae_usd_billions": 143.303,
-              "zero_baseline_mae_usd_billions": 44.999,
-              "mae_vs_zero_improvement_pct": -218.5,
-              "direction_match_all_samples_pct": 67.6
+              "auction_known_proxy_mae_usd_billions": 143.843,
+              "zero_baseline_mae_usd_billions": 44.929,
+              "mae_vs_zero_improvement_pct": -220.2,
+              "direction_match_all_samples_pct": 67.7
             },
             "by_year": {
               "2025": {
@@ -2836,37 +2836,28 @@
               },
               "2026": {
                 "earlier_results_only_proxy": {
-                  "samples": 196,
-                  "known_event_samples": 196,
+                  "samples": 197,
+                  "known_event_samples": 197,
                   "known_event_coverage_pct": 100,
-                  "auction_known_proxy_mae_usd_billions": 457.497,
-                  "zero_baseline_mae_usd_billions": 43.382,
-                  "mae_vs_zero_improvement_pct": -954.6,
-                  "direction_match_all_samples_pct": 39.3
+                  "auction_known_proxy_mae_usd_billions": 456.98,
+                  "zero_baseline_mae_usd_billions": 43.251,
+                  "mae_vs_zero_improvement_pct": -956.6,
+                  "direction_match_all_samples_pct": 39.6
                 },
                 "announced_offerings_proxy": {
-                  "samples": 196,
-                  "known_event_samples": 196,
+                  "samples": 197,
+                  "known_event_samples": 197,
                   "known_event_coverage_pct": 100,
-                  "auction_known_proxy_mae_usd_billions": 178.634,
-                  "zero_baseline_mae_usd_billions": 43.382,
-                  "mae_vs_zero_improvement_pct": -311.8,
-                  "direction_match_all_samples_pct": 63.8
+                  "auction_known_proxy_mae_usd_billions": 179.533,
+                  "zero_baseline_mae_usd_billions": 43.251,
+                  "mae_vs_zero_improvement_pct": -315.1,
+                  "direction_match_all_samples_pct": 64
                 }
               }
             }
           }
         },
         "recent_historical_comparisons": [
-          {
-            "asof": "2026-12-08",
-            "target": "2026-12-09",
-            "known_auction_bill_proxy_usd_billions": 0,
-            "realized_dts_bill_net_usd_billions": -0.013,
-            "known_event_count": 0,
-            "announced_issuance_bill_proxy_usd_billions": 0,
-            "announced_event_count": 0
-          },
           {
             "asof": "2026-12-09",
             "target": "2026-12-10",
@@ -2911,6 +2902,15 @@
             "known_event_count": 0,
             "announced_issuance_bill_proxy_usd_billions": 0,
             "announced_event_count": 0
+          },
+          {
+            "asof": "2026-12-16",
+            "target": "2026-12-17",
+            "known_auction_bill_proxy_usd_billions": -183.67,
+            "realized_dts_bill_net_usd_billions": -1.982,
+            "known_event_count": 2,
+            "announced_issuance_bill_proxy_usd_billions": -183.67,
+            "announced_event_count": 2
           }
         ],
         "full_TGA_forecast_validated": false,
@@ -2936,7 +2936,7 @@
       "last_date": null,
       "data": {
         "status": "v22_lagged_feature_join_incomplete",
-        "as_of": "2026-12-18T13:55:58.236Z",
+        "as_of": "2026-12-19T13:17:30.071Z",
         "gold_proxy": "Yahoo GC=F hourly to New-York-session 4h, validated closed candles",
         "asof_policy": "Conservative calendar-day delays only. Not a verified source release calendar or historical vintage archive.",
         "assumed_not_before_lags_calendar_days": {
@@ -3034,22 +3034,22 @@
             "conservative_lag_calendar_days": 2
           },
           "COT_NET": {
-            "observations": 155,
+            "observations": 156,
             "first_observation_date": "2024-01-02",
-            "last_observation_date": "2026-12-14",
+            "last_observation_date": "2026-12-16",
             "conservative_lag_calendar_days": 15
           },
           "COT_OI": {
-            "observations": 155,
+            "observations": 156,
             "first_observation_date": "2024-01-02",
-            "last_observation_date": "2026-12-14",
+            "last_observation_date": "2026-12-16",
             "conservative_lag_calendar_days": 15
           },
           "TGA": {
-            "observations": 742,
+            "observations": 743,
             "duplicate_observation_dates_excluded": 0,
             "first_observation_date": "2024-01-02",
-            "last_observation_date": "2026-12-16",
+            "last_observation_date": "2026-12-17",
             "conservative_lag_calendar_days": 3
           },
           "GLD_TONNES_DELTA": {
@@ -3061,13 +3061,13 @@
           }
         },
         "ohlc_quality": {
-          "raw": 14286,
-          "missing_ohlc": 2996,
-          "off_hour": 17,
-          "unclosed": 1,
+          "raw": 14300,
+          "missing_ohlc": 3003,
+          "off_hour": 16,
+          "unclosed": 0,
           "duplicate_hours": 0,
           "nonconsecutive_groups": 0,
-          "incomplete_groups": 36
+          "incomplete_groups": 35
         },
         "gld_official_holdings_source_coverage": {
           "source": "SPDR GLD official XLSX",
@@ -3091,7 +3091,7 @@
           "real_historical_archive_vintage_verified": false
         },
         "joined_feature_audit": {
-          "candle_count": 2433,
+          "candle_count": 2435,
           "complete": 0,
           "complete_pct": 0,
           "source_coverage": {
@@ -3131,27 +3131,27 @@
               "pct": 0
             },
             "DXY": {
-              "joined_candles": 2433,
+              "joined_candles": 2435,
               "stale_rejected_candles": 0,
               "pct": 100
             },
             "COT_NET": {
-              "joined_candles": 2237,
+              "joined_candles": 2239,
               "stale_rejected_candles": 196,
-              "pct": 91.9
+              "pct": 92
             },
             "COT_OI": {
-              "joined_candles": 2237,
+              "joined_candles": 2239,
               "stale_rejected_candles": 196,
-              "pct": 91.9
+              "pct": 92
             },
             "TGA": {
-              "joined_candles": 2433,
+              "joined_candles": 2435,
               "stale_rejected_candles": 0,
               "pct": 100
             },
             "GLD_TONNES_DELTA": {
-              "joined_candles": 2433,
+              "joined_candles": 2435,
               "stale_rejected_candles": 0,
               "pct": 100
             }
@@ -3177,7 +3177,7 @@
               }
             },
             {
-              "close_utc": "2026-12-18T11:00:00.000Z",
+              "close_utc": "2026-12-18T19:00:00.000Z",
               "all_required_available": false,
               "asof_dates": {
                 "DFII10": null,
@@ -3305,8 +3305,8 @@
             ]
           },
           "2026": {
-            "candles": 1193,
-            "candle_count": 1193,
+            "candles": 1195,
+            "candle_count": 1195,
             "complete": 0,
             "complete_pct": 0,
             "source_coverage": {
@@ -3346,27 +3346,27 @@
                 "pct": 0
               },
               "DXY": {
-                "joined_candles": 1193,
+                "joined_candles": 1195,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "COT_NET": {
-                "joined_candles": 1193,
+                "joined_candles": 1195,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "COT_OI": {
-                "joined_candles": 1193,
+                "joined_candles": 1195,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "TGA": {
-                "joined_candles": 1193,
+                "joined_candles": 1195,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "GLD_TONNES_DELTA": {
-                "joined_candles": 1193,
+                "joined_candles": 1195,
                 "stale_rejected_candles": 0,
                 "pct": 100
               }
@@ -3392,7 +3392,7 @@
                 }
               },
               {
-                "close_utc": "2026-12-18T11:00:00.000Z",
+                "close_utc": "2026-12-18T19:00:00.000Z",
                 "all_required_available": false,
                 "asof_dates": {
                   "DFII10": null,
@@ -3476,7 +3476,7 @@
       "last_date": null,
       "data": {
         "status": "v22_source_feasibility_audit",
-        "as_of": "2026-12-18T13:55:40.495Z",
+        "as_of": "2026-12-19T13:17:13.159Z",
         "fred": [
           {
             "series": "DFII10",
@@ -3518,42 +3518,42 @@
           {
             "symbol": "GC=F",
             "status": "available",
-            "bars": 13668,
-            "valid_ohlc_bars": 10813,
-            "invalid_or_missing_ohlc_bars": 2855,
+            "bars": 13682,
+            "valid_ohlc_bars": 10820,
+            "invalid_or_missing_ohlc_bars": 2862,
             "first_date": "2025-02-02T23:00:00.000Z",
-            "last_date": "2026-12-18T13:45:39.000Z",
+            "last_date": "2026-12-18T21:00:00.000Z",
             "hourly_per_year": {
               "2024": 0,
               "2025": 5281,
-              "2026": 5532
+              "2026": 5539
             },
-            "complete_utc_four_hour_buckets": 2343,
+            "complete_utc_four_hour_buckets": 2345,
             "complete_utc_four_hour_per_year": {
               "2024": 0,
               "2025": 1144,
-              "2026": 1199
+              "2026": 1201
             },
             "exchange_session_aligned_4h_verified": false
           },
           {
             "symbol": "GLD",
             "status": "available",
-            "bars": 3297,
-            "valid_ohlc_bars": 3283,
+            "bars": 3304,
+            "valid_ohlc_bars": 3290,
             "invalid_or_missing_ohlc_bars": 14,
             "first_date": "2025-02-03T14:30:00.000Z",
-            "last_date": "2026-12-17T21:00:00.000Z",
+            "last_date": "2026-12-18T21:00:00.000Z",
             "hourly_per_year": {
               "2024": 0,
               "2025": 1601,
-              "2026": 1682
+              "2026": 1689
             },
-            "complete_utc_four_hour_buckets": 466,
+            "complete_utc_four_hour_buckets": 467,
             "complete_utc_four_hour_per_year": {
               "2024": 0,
               "2025": 227,
-              "2026": 239
+              "2026": 240
             },
             "exchange_session_aligned_4h_verified": false
           }
@@ -3844,14 +3844,14 @@
     "full-history-backtest": {
       "status": "historical_2023_plus_walk_forward_research",
       "error": null,
-      "observations": 992,
+      "observations": 993,
       "first_date": "2023-01-03",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "data": {
         "status": "historical_2023_plus_walk_forward_research",
         "first_date": "2023-01-03",
-        "last_date": "2026-12-16",
-        "observations": 992,
+        "last_date": "2026-12-17",
+        "observations": 993,
         "results": {
           "D+1": {
             "2023": {
@@ -3916,22 +3916,22 @@
             },
             "2026": {
               "zero": {
-                "samples": 240,
-                "mae_usd_billions": 27.286,
+                "samples": 241,
+                "mae_usd_billions": 27.262,
                 "direction_accuracy_pct": 0,
                 "predicted_nonzero": 0
               },
               "weekday": {
-                "samples": 240,
-                "mae_usd_billions": 23.829,
-                "direction_accuracy_pct": 66.7,
-                "predicted_nonzero": 240
+                "samples": 241,
+                "mae_usd_billions": 23.814,
+                "direction_accuracy_pct": 66.8,
+                "predicted_nonzero": 241
               },
               "calendar": {
-                "samples": 240,
-                "mae_usd_billions": 24.24,
-                "direction_accuracy_pct": 68.3,
-                "predicted_nonzero": 240
+                "samples": 241,
+                "mae_usd_billions": 24.221,
+                "direction_accuracy_pct": 68.5,
+                "predicted_nonzero": 241
               }
             }
           },
@@ -3998,22 +3998,22 @@
             },
             "2026": {
               "zero": {
-                "samples": 238,
-                "mae_usd_billions": 47.752,
+                "samples": 239,
+                "mae_usd_billions": 47.783,
                 "direction_accuracy_pct": 0,
                 "predicted_nonzero": 0
               },
               "weekday": {
-                "samples": 238,
-                "mae_usd_billions": 44.987,
-                "direction_accuracy_pct": 61.8,
-                "predicted_nonzero": 238
+                "samples": 239,
+                "mae_usd_billions": 45.117,
+                "direction_accuracy_pct": 61.5,
+                "predicted_nonzero": 239
               },
               "calendar": {
-                "samples": 238,
-                "mae_usd_billions": 43.166,
-                "direction_accuracy_pct": 68.1,
-                "predicted_nonzero": 238
+                "samples": 239,
+                "mae_usd_billions": 43.204,
+                "direction_accuracy_pct": 68.2,
+                "predicted_nonzero": 239
               }
             }
           },
@@ -4080,22 +4080,22 @@
             },
             "2026": {
               "zero": {
-                "samples": 236,
-                "mae_usd_billions": 60.304,
+                "samples": 237,
+                "mae_usd_billions": 60.46,
                 "direction_accuracy_pct": 0,
                 "predicted_nonzero": 0
               },
               "weekday": {
-                "samples": 236,
-                "mae_usd_billions": 60.431,
-                "direction_accuracy_pct": 57.6,
-                "predicted_nonzero": 236
+                "samples": 237,
+                "mae_usd_billions": 60.613,
+                "direction_accuracy_pct": 57.4,
+                "predicted_nonzero": 237
               },
               "calendar": {
-                "samples": 236,
-                "mae_usd_billions": 57.657,
-                "direction_accuracy_pct": 64.8,
-                "predicted_nonzero": 236
+                "samples": 237,
+                "mae_usd_billions": 57.762,
+                "direction_accuracy_pct": 65,
+                "predicted_nonzero": 237
               }
             }
           }
@@ -4112,25 +4112,25 @@
             "training_mae_usd_billions": 21.614,
             "holdout": {
               "zero": {
-                "samples": 240,
-                "mae_usd_billions": 27.286,
+                "samples": 241,
+                "mae_usd_billions": 27.262,
                 "direction_accuracy_pct": 0,
                 "predicted_nonzero": 0
               },
               "weekday": {
-                "samples": 240,
-                "mae_usd_billions": 23.829,
-                "direction_accuracy_pct": 66.7,
-                "predicted_nonzero": 240
+                "samples": 241,
+                "mae_usd_billions": 23.814,
+                "direction_accuracy_pct": 66.8,
+                "predicted_nonzero": 241
               },
               "calendar": {
-                "samples": 240,
-                "mae_usd_billions": 24.24,
-                "direction_accuracy_pct": 68.3,
-                "predicted_nonzero": 240
+                "samples": 241,
+                "mae_usd_billions": 24.221,
+                "direction_accuracy_pct": 68.5,
+                "predicted_nonzero": 241
               }
             },
-            "selected_vs_zero_holdout_mae_improvement_pct": 12.7,
+            "selected_vs_zero_holdout_mae_improvement_pct": 12.6,
             "holdout_passes_mae": true
           },
           "D+3": {
@@ -4144,22 +4144,22 @@
             "training_mae_usd_billions": 39.443,
             "holdout": {
               "zero": {
-                "samples": 238,
-                "mae_usd_billions": 47.752,
+                "samples": 239,
+                "mae_usd_billions": 47.783,
                 "direction_accuracy_pct": 0,
                 "predicted_nonzero": 0
               },
               "weekday": {
-                "samples": 238,
-                "mae_usd_billions": 44.987,
-                "direction_accuracy_pct": 61.8,
-                "predicted_nonzero": 238
+                "samples": 239,
+                "mae_usd_billions": 45.117,
+                "direction_accuracy_pct": 61.5,
+                "predicted_nonzero": 239
               },
               "calendar": {
-                "samples": 238,
-                "mae_usd_billions": 43.166,
-                "direction_accuracy_pct": 68.1,
-                "predicted_nonzero": 238
+                "samples": 239,
+                "mae_usd_billions": 43.204,
+                "direction_accuracy_pct": 68.2,
+                "predicted_nonzero": 239
               }
             },
             "selected_vs_zero_holdout_mae_improvement_pct": 9.6,
@@ -4176,25 +4176,25 @@
             "training_mae_usd_billions": 51.18,
             "holdout": {
               "zero": {
-                "samples": 236,
-                "mae_usd_billions": 60.304,
+                "samples": 237,
+                "mae_usd_billions": 60.46,
                 "direction_accuracy_pct": 0,
                 "predicted_nonzero": 0
               },
               "weekday": {
-                "samples": 236,
-                "mae_usd_billions": 60.431,
-                "direction_accuracy_pct": 57.6,
-                "predicted_nonzero": 236
+                "samples": 237,
+                "mae_usd_billions": 60.613,
+                "direction_accuracy_pct": 57.4,
+                "predicted_nonzero": 237
               },
               "calendar": {
-                "samples": 236,
-                "mae_usd_billions": 57.657,
-                "direction_accuracy_pct": 64.8,
-                "predicted_nonzero": 236
+                "samples": 237,
+                "mae_usd_billions": 57.762,
+                "direction_accuracy_pct": 65,
+                "predicted_nonzero": 237
               }
             },
-            "selected_vs_zero_holdout_mae_improvement_pct": 4.4,
+            "selected_vs_zero_holdout_mae_improvement_pct": 4.5,
             "holdout_passes_mae": true
           }
         },
@@ -4265,30 +4265,30 @@
             },
             "2026": {
               "zero": {
-                "samples": 232,
-                "mae_usd_billions": 27.167,
+                "samples": 233,
+                "mae_usd_billions": 27.143,
                 "direction_accuracy_pct": 0,
                 "predicted_nonzero": 0
               },
               "weekday": {
-                "samples": 232,
-                "mae_usd_billions": 23.707,
-                "direction_accuracy_pct": 66.8,
-                "predicted_nonzero": 232
+                "samples": 233,
+                "mae_usd_billions": 23.693,
+                "direction_accuracy_pct": 67,
+                "predicted_nonzero": 233
               },
               "calendar": {
-                "samples": 232,
-                "mae_usd_billions": 24.119,
-                "direction_accuracy_pct": 68.1,
-                "predicted_nonzero": 232
+                "samples": 233,
+                "mae_usd_billions": 24.1,
+                "direction_accuracy_pct": 68.2,
+                "predicted_nonzero": 233
               }
             }
           },
           "paired_mae_improvement_usd_billions": {
-            "observed": 3.46,
+            "observed": 3.45,
             "moving_block_95pct_ci": [
-              2.048,
-              4.881
+              2.09,
+              4.818
             ],
             "block_length": 10,
             "bootstrap_draws": 1200,
@@ -4298,22 +4298,22 @@
           "holdout_year": "2026",
           "holdout": {
             "zero": {
-              "samples": 232,
-              "mae_usd_billions": 27.167,
+              "samples": 233,
+              "mae_usd_billions": 27.143,
               "direction_accuracy_pct": 0,
               "predicted_nonzero": 0
             },
             "weekday": {
-              "samples": 232,
-              "mae_usd_billions": 23.707,
-              "direction_accuracy_pct": 66.8,
-              "predicted_nonzero": 232
+              "samples": 233,
+              "mae_usd_billions": 23.693,
+              "direction_accuracy_pct": 67,
+              "predicted_nonzero": 233
             },
             "calendar": {
-              "samples": 232,
-              "mae_usd_billions": 24.119,
-              "direction_accuracy_pct": 68.1,
-              "predicted_nonzero": 232
+              "samples": 233,
+              "mae_usd_billions": 24.1,
+              "direction_accuracy_pct": 68.2,
+              "predicted_nonzero": 233
             }
           },
           "selected_vs_zero_holdout_mae_improvement_pct": 12.7
@@ -4337,30 +4337,22 @@
     "v22-cot-audit": {
       "status": "cot_source_access_ok",
       "error": null,
-      "observations": 155,
+      "observations": 156,
       "first_date": null,
       "last_date": null,
       "data": {
         "status": "cot_source_access_ok",
         "source": "CFTC Disaggregated Futures Only (72hh-3qpy)",
         "contract_market_code": "088691",
-        "observations": 155,
+        "observations": 156,
         "first_observation_date": "2024-01-02",
-        "last_observation_date": "2026-12-14",
+        "last_observation_date": "2026-12-16",
         "coverage_by_year": {
           "2024": 53,
           "2025": 52,
-          "2026": 50
+          "2026": 51
         },
         "recent_reports_observation_date_only": [
-          {
-            "date": "2026-11-24",
-            "long": 122882,
-            "short": 21471,
-            "net": 101411,
-            "open_interest": 373563,
-            "market": "GOLD - COMMODITY EXCHANGE INC."
-          },
           {
             "date": "2026-12-01",
             "long": 120824,
@@ -4383,6 +4375,14 @@
             "short": 24373,
             "net": 107629,
             "open_interest": 364820,
+            "market": "GOLD - COMMODITY EXCHANGE INC."
+          },
+          {
+            "date": "2026-12-16",
+            "long": 131231,
+            "short": 24321,
+            "net": 106910,
+            "open_interest": 365321,
             "market": "GOLD - COMMODITY EXCHANGE INC."
           }
         ],
@@ -6293,9 +6293,9 @@
     "tga-2026": {
       "status": "year_source_ok",
       "error": null,
-      "observations": 241,
+      "observations": 242,
       "first_date": "2026-01-02",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "data": null
     }
   }
