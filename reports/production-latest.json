@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-19T13:17:34.149841+00:00",
-  "commit": "fc403e06e35cf47e7d988f99138eaa7ada0875b0",
+  "checked_at_utc": "2026-12-20T13:22:54.492814+00:00",
+  "commit": "b8d9ef7e4f777ce8470e4cd65881f3600b0139da",
   "commit_role": "workflow_trigger_commit_not_report_publication_commit",
-  "workflow_run_id": "50491804492",
+  "workflow_run_id": "50630438491",
   "checked_production_origin": "https://gold-v22-real-data-v1.vercel.app",
   "endpoints": {
     "forecast": {
@@ -21,16 +21,16 @@
       "last_date": null,
       "data": {
         "status": "research_cme_session_hour_integrity_audited",
-        "as_of": "2026-12-19T13:17:13.000Z",
+        "as_of": "2026-12-20T13:22:34.000Z",
         "source": "Yahoo GC=F 1h proxy",
         "new_york_session_anchor": "18:00 America/New_York (17:00 CT) daily CME Globex re-open, DST aware",
         "four_hour_slots": "18-22,22-02,02-06,06-10,10-14 New York local; 14-18 session-break overlap explicitly excluded",
         "counts": {
-          "raw_hours": 13682,
-          "distinct_raw_timestamps": 13682,
+          "raw_hours": 13676,
+          "distinct_raw_timestamps": 13676,
           "valid_ohlc_on_hour_nonduplicated": 10804,
-          "missing_or_invalid_ohlc": 2862,
-          "not_exact_utc_hour": 16,
+          "missing_or_invalid_ohlc": 2855,
+          "not_exact_utc_hour": 17,
           "unclosed_current_hour": 0,
           "duplicate_hour": 0,
           "duplicate_timestamp": 0,
@@ -180,9 +180,9 @@
         "status": "dxy_daily_source_access_ok",
         "source": "Yahoo chart DX-Y.NYB (ICE US Dollar Index)",
         "symbol": "DX-Y.NYB",
-        "raw_bars": 903,
+        "raw_bars": 904,
         "usable_unique_trading_days": 747,
-        "invalid_ohlc_bars": 156,
+        "invalid_ohlc_bars": 157,
         "duplicate_exchange_dates_excluded": 0,
         "first_date": "2024-01-02",
         "last_date": "2026-12-18",
@@ -1793,7 +1793,7 @@
             "source_as_of": null,
             "error": null
           },
-          "treasury": {
+          "forecast": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
@@ -1807,7 +1807,7 @@
             "source_as_of": "2026-12-17",
             "error": null
           },
-          "forecast": {
+          "treasury": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
@@ -1818,7 +1818,7 @@
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-19T13:16:50.000Z",
+            "source_as_of": "2026-12-20T13:22:10.000Z",
             "error": null
           },
           "v22-cot-audit": {
@@ -1846,7 +1846,7 @@
             "http_status": 200,
             "valid": false,
             "failure_type": "source_validation_failed",
-            "source_as_of": "2026-12-19T13:17:01.453Z",
+            "source_as_of": "2026-12-20T13:22:21.256Z",
             "error": "v22_source_feasibility_audit"
           }
         },
@@ -2936,7 +2936,7 @@
       "last_date": null,
       "data": {
         "status": "v22_lagged_feature_join_incomplete",
-        "as_of": "2026-12-19T13:17:30.071Z",
+        "as_of": "2026-12-20T13:22:50.700Z",
         "gold_proxy": "Yahoo GC=F hourly to New-York-session 4h, validated closed candles",
         "asof_policy": "Conservative calendar-day delays only. Not a verified source release calendar or historical vintage archive.",
         "assumed_not_before_lags_calendar_days": {
@@ -3061,9 +3061,9 @@
           }
         },
         "ohlc_quality": {
-          "raw": 14300,
-          "missing_ohlc": 3003,
-          "off_hour": 16,
+          "raw": 14294,
+          "missing_ohlc": 2996,
+          "off_hour": 17,
           "unclosed": 0,
           "duplicate_hours": 0,
           "nonconsecutive_groups": 0,
@@ -3476,7 +3476,7 @@
       "last_date": null,
       "data": {
         "status": "v22_source_feasibility_audit",
-        "as_of": "2026-12-19T13:17:13.159Z",
+        "as_of": "2026-12-20T13:22:33.792Z",
         "fred": [
           {
             "series": "DFII10",
@@ -3518,15 +3518,15 @@
           {
             "symbol": "GC=F",
             "status": "available",
-            "bars": 13682,
-            "valid_ohlc_bars": 10820,
-            "invalid_or_missing_ohlc_bars": 2862,
+            "bars": 13676,
+            "valid_ohlc_bars": 10821,
+            "invalid_or_missing_ohlc_bars": 2855,
             "first_date": "2025-02-02T23:00:00.000Z",
-            "last_date": "2026-12-18T21:00:00.000Z",
+            "last_date": "2026-12-18T21:59:56.000Z",
             "hourly_per_year": {
               "2024": 0,
               "2025": 5281,
-              "2026": 5539
+              "2026": 5540
             },
             "complete_utc_four_hour_buckets": 2345,
             "complete_utc_four_hour_per_year": {
