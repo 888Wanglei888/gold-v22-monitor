@@ -1,12 +1,12 @@
 {
   "source": "SPDR GLD Historical Archive (official)",
   "url": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
-  "checked_at_utc": "2026-12-15T07:01:23.616767+00:00",
+  "checked_at_utc": "2026-12-21T19:25:04.392156+00:00",
   "raw_archive_redistributed": false,
   "actual_etf_flow_calculated": false,
   "verified_trade_time_release": false,
   "status": "official_gld_archive_readable",
-  "size_bytes": 546083,
+  "size_bytes": 546465,
   "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
   "worksheets": [
     {
@@ -61,16 +61,16 @@
     },
     {
       "xml_file": "xl/worksheets/sheet2.xml",
-      "row_count": 5758,
+      "row_count": 5762,
       "date_header_row": 1,
       "first_column_a_debug": {
-        "cells": 5758,
-        "nonempty": 5758,
+        "cells": 5762,
+        "nonempty": 5762,
         "types": {
-          "s": 5758
+          "s": 5762
         },
         "first_nonempty_row": 1,
-        "last_nonempty_row": 5758,
+        "last_nonempty_row": 5762,
         "masked_examples": [
           "##-Dec-####",
           "##-Feb-####",
@@ -86,10 +86,10 @@
         "gold_tonnes": "J"
       },
       "gold_tonnes_change_coverage": {
-        "valid_date_tonnes_pairs": 5551,
+        "valid_date_tonnes_pairs": 5555,
         "first_date": "2004-11-18",
-        "last_date": "2026-12-14",
-        "historical_daily_change_samples": 5550,
+        "last_date": "2026-12-18",
+        "historical_daily_change_samples": 5554,
         "counts_by_year": {
           "2024": {
             "sample_days": 252,
@@ -104,10 +104,10 @@
             "holdings_unchanged_days": 45
           },
           "2026": {
-            "sample_days": 239,
-            "holdings_increased_days": 93,
-            "holdings_decreased_days": 108,
-            "holdings_unchanged_days": 38
+            "sample_days": 243,
+            "holdings_increased_days": 94,
+            "holdings_decreased_days": 109,
+            "holdings_unchanged_days": 40
           }
         },
         "true_net_etf_flow_not_inferred": true
@@ -117,13 +117,13 @@
       ],
       "date_column_candidates": {
         "A": {
-          "count": 5757,
+          "count": 5761,
           "first": "2004-11-18",
-          "last": "2026-12-14"
+          "last": "2026-12-18"
         }
       },
       "date_cell_storage_types": {
-        "s": 5757
+        "s": 5761
       },
       "unparsed_date_shapes": [],
       "header_topics": [
