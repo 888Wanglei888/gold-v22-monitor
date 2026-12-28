@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-27T14:37:52.626212+00:00",
-  "commit": "56e6efba75791706d5800abffb870fe5ff0842c7",
+  "checked_at_utc": "2026-12-28T17:52:43.982952+00:00",
+  "commit": "28c8b0786fea539c2abcac7f1fc8d0334c42b19d",
   "commit_role": "workflow_trigger_commit_not_report_publication_commit",
-  "workflow_run_id": "52123695886",
+  "workflow_run_id": "52351468429",
   "checked_production_origin": "https://gold-v22-real-data-v1.vercel.app",
   "endpoints": {
     "forecast": {
@@ -21,28 +21,28 @@
       "last_date": null,
       "data": {
         "status": "research_cme_session_hour_integrity_audited",
-        "as_of": "2026-12-27T14:37:21.000Z",
+        "as_of": "2026-12-28T17:52:25.000Z",
         "source": "Yahoo GC=F 1h proxy",
         "new_york_session_anchor": "18:00 America/New_York (17:00 CT) daily CME Globex re-open, DST aware",
         "four_hour_slots": "18-22,22-02,02-06,06-10,10-14 New York local; 14-18 session-break overlap explicitly excluded",
         "counts": {
-          "raw_hours": 13784,
-          "distinct_raw_timestamps": 13784,
-          "valid_ohlc_on_hour_nonduplicated": 10880,
-          "missing_or_invalid_ohlc": 2883,
+          "raw_hours": 13821,
+          "distinct_raw_timestamps": 13821,
+          "valid_ohlc_on_hour_nonduplicated": 10898,
+          "missing_or_invalid_ohlc": 2901,
           "not_exact_utc_hour": 21,
-          "unclosed_current_hour": 0,
+          "unclosed_current_hour": 1,
           "duplicate_hour": 0,
           "duplicate_timestamp": 0,
-          "candidate_buckets": 2383,
-          "closed_session_aligned_4h": 2349,
-          "excluded_incomplete_buckets": 34,
+          "candidate_buckets": 2388,
+          "closed_session_aligned_4h": 2353,
+          "excluded_incomplete_buckets": 35,
           "excluded_nonconsecutive_buckets": 0,
           "excluded_unclosed_buckets": 0
         },
         "closed_4h_by_year": {
           "2025": 1138,
-          "2026": 1211
+          "2026": 1215
         },
         "closed_4h_by_month": [
           {
@@ -135,7 +135,7 @@
           },
           {
             "month": "2026-12",
-            "closed_4h_candles": 81
+            "closed_4h_candles": 85
           }
         ],
         "first_accepted_candle": {
@@ -149,14 +149,14 @@
           "close": 2811.5
         },
         "last_accepted_candle": {
-          "session_date": "2026-12-23",
-          "session_slot": 0,
-          "first_hour_utc": "2026-12-23T23:00:00.000Z",
-          "close_time_utc": "2026-12-24T03:00:00.000Z",
-          "open": 3641.300048828125,
-          "high": 3650.800048828125,
-          "low": 3621.39990234375,
-          "close": 3650
+          "session_date": "2026-12-27",
+          "session_slot": 3,
+          "first_hour_utc": "2026-12-28T11:00:00.000Z",
+          "close_time_utc": "2026-12-28T15:00:00.000Z",
+          "open": 3614,
+          "high": 3616.60009765625,
+          "low": 3594.10009765625,
+          "close": 3601.10009765625
         },
         "latest_month": "2026-12",
         "data_quality_gate_passed_for_live_execution": false,
@@ -175,27 +175,23 @@
       "error": null,
       "observations": null,
       "first_date": "2024-01-02",
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-28",
       "data": {
         "status": "dxy_daily_source_access_ok",
         "source": "Yahoo chart DX-Y.NYB (ICE US Dollar Index)",
         "symbol": "DX-Y.NYB",
-        "raw_bars": 909,
-        "usable_unique_trading_days": 751,
+        "raw_bars": 910,
+        "usable_unique_trading_days": 752,
         "invalid_ohlc_bars": 158,
         "duplicate_exchange_dates_excluded": 0,
         "first_date": "2024-01-02",
-        "last_date": "2026-12-24",
+        "last_date": "2026-12-28",
         "by_year": {
           "2024": 252,
           "2025": 252,
-          "2026": 247
+          "2026": 248
         },
         "recent": [
-          {
-            "date": "2026-12-22",
-            "close": 106.11000061035156
-          },
           {
             "date": "2026-12-23",
             "close": 106.37000274658203
@@ -203,6 +199,10 @@
           {
             "date": "2026-12-24",
             "close": 106.05999755859375
+          },
+          {
+            "date": "2026-12-28",
+            "close": 106.46900177001953
           }
         ],
         "usable_for_full_v22_point_in_time": false,
@@ -1786,21 +1786,14 @@
           "v22-ohlc-integrity"
         ],
         "checks": {
-          "forecast": {
+          "v22-ohlc-integrity": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-23",
+            "source_as_of": "2026-12-28T17:52:00.000Z",
             "error": null
           },
-          "treasury": {
-            "http_status": 200,
-            "valid": true,
-            "failure_type": null,
-            "source_as_of": "2026-12-23",
-            "error": null
-          },
-          "v22-cot-audit": {
+          "v22-dxy-audit": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
@@ -1814,25 +1807,25 @@
             "source_as_of": "2026-12-23",
             "error": null
           },
-          "v22-dxy-audit": {
+          "v22-cot-audit": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
             "source_as_of": null,
             "error": null
           },
-          "v22-ohlc-integrity": {
+          "treasury": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": "2026-12-27T14:37:21.000Z",
+            "source_as_of": "2026-12-23",
             "error": null
           },
-          "holdout-backtest": {
+          "forecast": {
             "http_status": 200,
             "valid": true,
             "failure_type": null,
-            "source_as_of": null,
+            "source_as_of": "2026-12-23",
             "error": null
           },
           "robustness-backtest": {
@@ -1842,11 +1835,18 @@
             "source_as_of": "2026-12-23",
             "error": null
           },
+          "holdout-backtest": {
+            "http_status": 200,
+            "valid": true,
+            "failure_type": null,
+            "source_as_of": null,
+            "error": null
+          },
           "v22-source-audit": {
             "http_status": 200,
             "valid": false,
             "failure_type": "source_validation_failed",
-            "source_as_of": "2026-12-27T14:37:32.903Z",
+            "source_as_of": "2026-12-28T17:52:11.763Z",
             "error": "v22_source_feasibility_audit"
           }
         },
@@ -2936,7 +2936,7 @@
       "last_date": null,
       "data": {
         "status": "v22_lagged_feature_join_incomplete",
-        "as_of": "2026-12-27T14:37:48.992Z",
+        "as_of": "2026-12-28T17:52:40.913Z",
         "gold_proxy": "Yahoo GC=F hourly to New-York-session 4h, validated closed candles",
         "asof_policy": "Conservative calendar-day delays only. Not a verified source release calendar or historical vintage archive.",
         "assumed_not_before_lags_calendar_days": {
@@ -3027,10 +3027,10 @@
             "conservative_lag_calendar_days": 9
           },
           "DXY": {
-            "observations": 751,
+            "observations": 752,
             "duplicate_observation_dates_excluded": 0,
             "first_observation_date": "2024-01-02",
-            "last_observation_date": "2026-12-24",
+            "last_observation_date": "2026-12-28",
             "conservative_lag_calendar_days": 2
           },
           "COT_NET": {
@@ -3061,13 +3061,13 @@
           }
         },
         "ohlc_quality": {
-          "raw": 14402,
-          "missing_ohlc": 3024,
+          "raw": 14439,
+          "missing_ohlc": 3042,
           "off_hour": 21,
-          "unclosed": 0,
+          "unclosed": 1,
           "duplicate_hours": 0,
           "nonconsecutive_groups": 0,
-          "incomplete_groups": 37
+          "incomplete_groups": 38
         },
         "gld_official_holdings_source_coverage": {
           "source": "SPDR GLD official XLSX",
@@ -3091,7 +3091,7 @@
           "real_historical_archive_vintage_verified": false
         },
         "joined_feature_audit": {
-          "candle_count": 2451,
+          "candle_count": 2455,
           "complete": 0,
           "complete_pct": 0,
           "source_coverage": {
@@ -3131,27 +3131,27 @@
               "pct": 0
             },
             "DXY": {
-              "joined_candles": 2451,
+              "joined_candles": 2455,
               "stale_rejected_candles": 0,
               "pct": 100
             },
             "COT_NET": {
-              "joined_candles": 2255,
+              "joined_candles": 2259,
               "stale_rejected_candles": 196,
               "pct": 92
             },
             "COT_OI": {
-              "joined_candles": 2255,
+              "joined_candles": 2259,
               "stale_rejected_candles": 196,
               "pct": 92
             },
             "TGA": {
-              "joined_candles": 2451,
+              "joined_candles": 2455,
               "stale_rejected_candles": 0,
               "pct": 100
             },
             "GLD_TONNES_DELTA": {
-              "joined_candles": 2451,
+              "joined_candles": 2455,
               "stale_rejected_candles": 0,
               "pct": 100
             }
@@ -3177,7 +3177,7 @@
               }
             },
             {
-              "close_utc": "2026-12-24T03:00:00.000Z",
+              "close_utc": "2026-12-28T15:00:00.000Z",
               "all_required_available": false,
               "asof_dates": {
                 "DFII10": null,
@@ -3187,11 +3187,11 @@
                 "SOFR": null,
                 "IORB": null,
                 "WRESBAL": null,
-                "DXY": "2026-12-22",
+                "DXY": "2026-12-24",
                 "COT_NET": "2026-12-08",
                 "COT_OI": "2026-12-08",
-                "TGA": "2026-12-21",
-                "GLD_TONNES_DELTA": "2026-12-21"
+                "TGA": "2026-12-23",
+                "GLD_TONNES_DELTA": "2026-12-24"
               }
             }
           ]
@@ -3305,8 +3305,8 @@
             ]
           },
           "2026": {
-            "candles": 1211,
-            "candle_count": 1211,
+            "candles": 1215,
+            "candle_count": 1215,
             "complete": 0,
             "complete_pct": 0,
             "source_coverage": {
@@ -3346,27 +3346,27 @@
                 "pct": 0
               },
               "DXY": {
-                "joined_candles": 1211,
+                "joined_candles": 1215,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "COT_NET": {
-                "joined_candles": 1211,
+                "joined_candles": 1215,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "COT_OI": {
-                "joined_candles": 1211,
+                "joined_candles": 1215,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "TGA": {
-                "joined_candles": 1211,
+                "joined_candles": 1215,
                 "stale_rejected_candles": 0,
                 "pct": 100
               },
               "GLD_TONNES_DELTA": {
-                "joined_candles": 1211,
+                "joined_candles": 1215,
                 "stale_rejected_candles": 0,
                 "pct": 100
               }
@@ -3392,7 +3392,7 @@
                 }
               },
               {
-                "close_utc": "2026-12-24T03:00:00.000Z",
+                "close_utc": "2026-12-28T15:00:00.000Z",
                 "all_required_available": false,
                 "asof_dates": {
                   "DFII10": null,
@@ -3402,11 +3402,11 @@
                   "SOFR": null,
                   "IORB": null,
                   "WRESBAL": null,
-                  "DXY": "2026-12-22",
+                  "DXY": "2026-12-24",
                   "COT_NET": "2026-12-08",
                   "COT_OI": "2026-12-08",
-                  "TGA": "2026-12-21",
-                  "GLD_TONNES_DELTA": "2026-12-21"
+                  "TGA": "2026-12-23",
+                  "GLD_TONNES_DELTA": "2026-12-24"
                 }
               }
             ]
@@ -3476,7 +3476,7 @@
       "last_date": null,
       "data": {
         "status": "v22_source_feasibility_audit",
-        "as_of": "2026-12-27T14:37:32.903Z",
+        "as_of": "2026-12-28T17:52:23.569Z",
         "fred": [
           {
             "series": "DFII10",
@@ -3518,36 +3518,36 @@
           {
             "symbol": "GC=F",
             "status": "available",
-            "bars": 13784,
-            "valid_ohlc_bars": 10901,
-            "invalid_or_missing_ohlc_bars": 2883,
+            "bars": 13821,
+            "valid_ohlc_bars": 10920,
+            "invalid_or_missing_ohlc_bars": 2901,
             "first_date": "2025-02-02T23:00:00.000Z",
-            "last_date": "2026-12-24T18:44:57.000Z",
+            "last_date": "2026-12-28T17:42:16.000Z",
             "hourly_per_year": {
               "2024": 0,
               "2025": 5281,
-              "2026": 5620
+              "2026": 5639
             },
-            "complete_utc_four_hour_buckets": 2362,
+            "complete_utc_four_hour_buckets": 2365,
             "complete_utc_four_hour_per_year": {
               "2024": 0,
               "2025": 1144,
-              "2026": 1218
+              "2026": 1221
             },
             "exchange_session_aligned_4h_verified": false
           },
           {
             "symbol": "GLD",
             "status": "available",
-            "bars": 3329,
-            "valid_ohlc_bars": 3314,
+            "bars": 3334,
+            "valid_ohlc_bars": 3319,
             "invalid_or_missing_ohlc_bars": 15,
             "first_date": "2025-02-03T14:30:00.000Z",
-            "last_date": "2026-12-24T18:00:00.000Z",
+            "last_date": "2026-12-28T17:52:20.000Z",
             "hourly_per_year": {
               "2024": 0,
               "2025": 1601,
-              "2026": 1713
+              "2026": 1718
             },
             "complete_utc_four_hour_buckets": 470,
             "complete_utc_four_hour_per_year": {
